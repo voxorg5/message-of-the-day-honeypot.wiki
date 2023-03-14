@@ -1,1 +1,1 @@
-Welcome to the message-of-the-day-honeypot wiki!
+Welcome to the UMD HACS202 Group A message-of-the-day-honeypot wiki! We will be using this page to document our process for setting up a message-of-the-day honeypot to observe the affects of varying message-of-the-day languages the actions of threat actors.
